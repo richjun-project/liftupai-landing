@@ -202,7 +202,7 @@ export const privacy: Record<LegalLang, LegalDoc> = {
     description: "What personal data LiftUp AI collects, why, who processes it, how long it is kept, and how to delete it.",
     effective: "Effective November 1, 2026",
     intro: [
-      "LiftUp AI (Google Play app name: \"LiftUp AI: Personal Trainer\"; localized Google Play names: \"LiftUp: KI Personal Trainer\", \"LiftUp : Coach Sportif IA\", \"LiftUp: Entrenador Personal IA\", \"LiftUp: Personal Trainer IA\", \"LiftUp：AI 健身教練\"; the \"App\") is an AI personal training app operated by Jun Hyeong Kim (Google Play developer name: kjh8870, the \"Operator\"). This policy explains what personal data the App and liftupai.net collect, why, who processes it on our behalf, and when it is deleted.",
+      "LiftUp AI (Google Play app name: \"LiftUp AI: Personal Trainer\"; localized Google Play names: \"LiftUp: KI Personal Trainer\", \"LiftUp : Coach Sportif IA\", \"LiftUp: Entrenador Personal IA\", \"LiftUp: Personal Trainer IA\", \"LiftUp：AI 健身教練\", \"LiftUp: AI Personlig Tränare\", \"LiftUp: AI Personlig Træner\", \"LiftUp: AI Personlig Trener\", \"LiftUp: AI-valmentaja & PT\", \"LiftUp: Trener Personalny AI\", \"LiftUp: Osobní Trenér AI\", \"LiftUp: Yapay Zeka Antrenör\", \"LiftUp: مدرب شخصي ذكاء اصطناعي\", \"LiftUp: AI Fitness Coach\", \"LiftUp Entraîneur personnel IA\"; the \"App\") is an AI personal training app operated by Jun Hyeong Kim (Google Play developer name: kjh8870, the \"Operator\"). This policy explains what personal data the App and liftupai.net collect, why, who processes it on our behalf, and when it is deleted.",
     ],
     sections: [
       {
@@ -398,7 +398,7 @@ export const deletion: Record<LegalLang, LegalDoc> = {
     description: "How to delete your LiftUp AI account and data, what is deleted, and what may be retained.",
     effective: "As of November 1, 2026",
     intro: [
-      "You can delete your LiftUp AI account (Google Play app name: \"LiftUp AI: Personal Trainer\"; localized Google Play names: \"LiftUp: KI Personal Trainer\", \"LiftUp : Coach Sportif IA\", \"LiftUp: Entrenador Personal IA\", \"LiftUp: Personal Trainer IA\", \"LiftUp：AI 健身教練\"; developer: kjh8870, operated by Jun Hyeong Kim) and all of its data right in the app, or request deletion by email without the app.",
+      "You can delete your LiftUp AI account (Google Play app name: \"LiftUp AI: Personal Trainer\"; localized Google Play names: \"LiftUp: KI Personal Trainer\", \"LiftUp : Coach Sportif IA\", \"LiftUp: Entrenador Personal IA\", \"LiftUp: Personal Trainer IA\", \"LiftUp：AI 健身教練\", \"LiftUp: AI Personlig Tränare\", \"LiftUp: AI Personlig Træner\", \"LiftUp: AI Personlig Trener\", \"LiftUp: AI-valmentaja & PT\", \"LiftUp: Trener Personalny AI\", \"LiftUp: Osobní Trenér AI\", \"LiftUp: Yapay Zeka Antrenör\", \"LiftUp: مدرب شخصي ذكاء اصطناعي\", \"LiftUp: AI Fitness Coach\", \"LiftUp Entraîneur personnel IA\"; developer: kjh8870, operated by Jun Hyeong Kim) and all of its data right in the app, or request deletion by email without the app.",
     ],
     sections: [
       {
